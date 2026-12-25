@@ -1,6 +1,6 @@
 # 主框架 → v0.0.7 实现与边界
 
-指导基线：当时的 ai-media-automation 固定版本（[当前公开仓](https://github.com/JiaCanZB/ai-media-automation-public)）。
+指导基线：当时的 ai-media-automation 固定版本（[当前公开仓](https://github.com/JiaCanZB/ai-media-automation)）。
 
 | 主框架 | 本仓职责与入口 | 验证 |
 |---|---|---|

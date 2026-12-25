@@ -47,7 +47,7 @@ python3 -m feedback.pipeline --project demo-brief --public-import fixtures/six-m
 
 ## 本地运行（Python 3.10+，无需密钥或第三方依赖）
 
-生产分工：本仓生成 `01-snapshot.md` 和 `02-transfer.md`。把这两份文件一起交给 [ai-media-ops](https://github.com/JiaCanZB/ai-media-ops-public) 做接收、分析、反馈和创意 Brief，不传后台原始文件。
+生产分工：本仓生成 `01-snapshot.md` 和 `02-transfer.md`。把这两份文件一起交给 [ai-media-ops](https://github.com/JiaCanZB/ai-media-ops) 做接收、分析、反馈和创意 Brief，不传后台原始文件。
 
 ```bash
 python3 -m feedback.pipeline --project demo-007 --capture-sample --collect-only --out output
@@ -60,7 +60,7 @@ python3 -m feedback.pipeline --project demo-007 --sample --out output
 python3 -m unittest discover -s tests -v
 ```
 
-旧版双平台回归可从运营中枢根目录运行 `python3 scripts/verify_feedback_loop.py --collection-repo ../ai-media-data-feedback`，用待发布的两仓代码串起接收、分析、反馈及最终草稿回读。验收命令及输出见 [运营中枢说明](https://github.com/JiaCanZB/ai-media-ops-public#单项目闭环验收)。
+旧版双平台回归可从运营中枢根目录运行 `python3 scripts/verify_feedback_loop.py --collection-repo ../ai-media-data-feedback`，用待发布的两仓代码串起接收、分析、反馈及最终草稿回读。验收命令及输出见 [运营中枢说明](https://github.com/JiaCanZB/ai-media-ops#单项目闭环验收)。
 
 导入自己的归一化导出或已获准的公开读数：把样例结构中的来源和记录替换为经核验的数据。自营来源类型选择 `authorized_export`，对标选择 `public_observation`。原始各平台后台表头**不是**直读格式，需要先按 [输入契约](docs/framework-map.md) 做映射。提供 `--authorized` 表示你确认这些文件有权使用且只含必要的聚合字段，不等于应用自动获取到平台权限。
 
@@ -70,7 +70,7 @@ python3 -m feedback.pipeline --project own-test --import-file my-export.local.js
 
 兼容的单仓验证依次生成 `01-snapshot.md`、`02-analysis.md`、`03-plan.md` 和 `04-receipt.md`。每步回读 Markdown 并核对前一阶段的摘要。同一输入重跑复用原修订，数据有变更则新建修订。v0.0.10 起，单仓验证和两仓交接均以 `awaiting_evidence` 记录待补证，只随结果返回，不转人工。旧修订中的 `awaiting_human` 表示待补证，旧回执保留可读，不改写历史。
 
-主框架是 [ai-media-automation](https://github.com/JiaCanZB/ai-media-automation-public)。本仓明确映射其三层五组、派工回传、数据口径、风险边界和离线验收。详见[框架映射与授权边界](docs/framework-map.md)和[变更记录](CHANGELOG.md)。
+主框架是 [ai-media-automation](https://github.com/JiaCanZB/ai-media-automation)。本仓明确映射其三层五组、派工回传、数据口径、风险边界和离线验收。详见[框架映射与授权边界](docs/framework-map.md)和[变更记录](CHANGELOG.md)。
 
 ## v0.0.11 候选：合成实验闭环
 

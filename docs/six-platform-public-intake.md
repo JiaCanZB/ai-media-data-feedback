@@ -1,6 +1,6 @@
 # v0.0.8｜六平台公开数据采集与交接
 
-只升级采集仓；主框架 [04 指标与反馈](https://github.com/JiaCanZB/ai-media-automation-public/blob/main/04-data-and-feedback-loop.md) 定义职责：[运营中枢](https://github.com/JiaCanZB/ai-media-ops-public) 接收、分析、反馈和创作。采集仓不另建下游流程。
+只升级采集仓；主框架 [04 指标与反馈](https://github.com/JiaCanZB/ai-media-automation/blob/main/04-data-and-feedback-loop.md) 定义职责：[运营中枢](https://github.com/JiaCanZB/ai-media-ops) 接收、分析、反馈和创作。采集仓不另建下游流程。
 
 ## 能力与边界（2026-12-14 东京复核）
 
