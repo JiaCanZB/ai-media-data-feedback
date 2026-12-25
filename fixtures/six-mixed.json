@@ -1,0 +1,310 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "platform": "douyin",
+      "source_id": "douyin-public-fixture",
+      "account": "douyin-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://www.douyin.com/video/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "video",
+              "metrics": {
+                "visible_likes": 31,
+                "visible_comments": 0,
+                "visible_plays": {
+                  "missing": "not_public"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "kuaishou",
+      "source_id": "kuaishou-public-fixture",
+      "account": "kuaishou-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://www.kuaishou.com/short-video/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "video",
+              "metrics": {
+                "visible_likes": 31,
+                "visible_comments": 0,
+                "visible_plays": 850
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "xiaohongshu",
+      "source_id": "xiaohongshu-public-fixture",
+      "account": "xiaohongshu-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://www.xiaohongshu.com/explore/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "image",
+              "metrics": {
+                "visible_likes": 31,
+                "visible_comments": 0,
+                "visible_favorites": "1.2万"
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "source_id": "x-public-fixture",
+      "account": "x-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://x.com/example/status/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "video",
+              "metrics": {
+                "visible_likes": 31,
+                "visible_comments": 0,
+                "visible_impressions": 922,
+                "visible_reposts": 2,
+                "visible_quotes": 1
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "facebook",
+      "source_id": "facebook-public-fixture",
+      "account": "facebook-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://www.facebook.com/example/posts/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "video",
+              "metrics": {
+                "visible_reactions": 31,
+                "visible_comments": 0,
+                "visible_shares": {
+                  "missing": "not_reported"
+                },
+                "visible_plays": 850
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "source_id": "tiktok-public-fixture",
+      "account": "tiktok-bench-fixture",
+      "route": "manual_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "metrics": {
+                "visible_followers": 900
+              }
+            },
+            {
+              "scope": "post",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "sample-post",
+              "link": "https://www.tiktok.com/@example/video/sample-post",
+              "published": "2026-12-12T04:00:00Z",
+              "format": "video",
+              "metrics": {
+                "visible_likes": 31,
+                "visible_comments": 0,
+                "visible_plays": 850,
+                "visible_favorites": {
+                  "missing": "not_public"
+                }
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "x",
+      "source_id": "x-media-public-fixture",
+      "account": "x-bench-fixture",
+      "route": "official_public",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "media",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "media-demo",
+              "post_id": "post-a",
+              "metrics": {
+                "media_view_count": 42
+              }
+            }
+          ]
+        },
+        {
+          "id": "page-2",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "media",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "id": "media-demo",
+              "post_id": "post-b",
+              "metrics": {
+                "media_view_count": 42
+              }
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "source_id": "douyin-authorized-fixture",
+      "account": "douyin-owned-fixture",
+      "route": "official_authorized",
+      "pages": [
+        {
+          "id": "page-1",
+          "state": "ok",
+          "entries": [
+            {
+              "scope": "account",
+              "observed": "2026-12-13T01:00:00Z",
+              "start": "2026-12-12T00:00:00Z",
+              "end": "2026-12-13T00:00:00Z",
+              "cohort": "organic",
+              "metrics": {
+                "owner_unique_viewers_period": 2000,
+                "owner_new_follows_period": 20
+              }
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

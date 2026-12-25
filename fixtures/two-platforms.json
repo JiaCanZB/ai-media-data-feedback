@@ -1,0 +1,167 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "platform": "douyin",
+      "account": "douyin-owned-fixture",
+      "role": "owned",
+      "kind": "fixture",
+      "source_id": "douyin-owned-fixture",
+      "records": [
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "unique_viewers_window",
+          "value": 2000,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "new_follows_window",
+          "value": 20,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "video_views_window",
+          "value": 2500,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "video_likes_window",
+          "value": 125,
+          "missing": null
+        }
+      ]
+    },
+    {
+      "platform": "douyin",
+      "account": "douyin-benchmark-fixture",
+      "role": "benchmark",
+      "kind": "fixture",
+      "source_id": "douyin-benchmark-fixture",
+      "records": [
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "video_likes_snapshot",
+          "value": 200,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "video_views_window",
+          "value": null,
+          "missing": "not_public"
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "new_follows_window",
+          "value": null,
+          "missing": "not_public"
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "account": "tiktok-owned-fixture",
+      "role": "owned",
+      "kind": "fixture",
+      "source_id": "tiktok-owned-fixture",
+      "records": [
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "unique_viewers_window",
+          "value": 2000,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "new_follows_window",
+          "value": 30,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "video_views_window",
+          "value": 2500,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "organic",
+          "definition": "video_likes_window",
+          "value": 125,
+          "missing": null
+        }
+      ]
+    },
+    {
+      "platform": "tiktok",
+      "account": "tiktok-benchmark-fixture",
+      "role": "benchmark",
+      "kind": "fixture",
+      "source_id": "tiktok-benchmark-fixture",
+      "records": [
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "video_likes_snapshot",
+          "value": 200,
+          "missing": null
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "video_views_window",
+          "value": null,
+          "missing": "not_public"
+        },
+        {
+          "observed": "2026-12-12T03:00:00Z",
+          "start": "2026-12-11T00:00:00Z",
+          "end": "2026-12-12T00:00:00Z",
+          "cohort": "public",
+          "definition": "new_follows_window",
+          "value": null,
+          "missing": "not_public"
+        }
+      ]
+    }
+  ]
+}
